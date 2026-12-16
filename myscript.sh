@@ -1,2 +1,1 @@
-echo "version1"
-this is test project
+echo "version 1"
